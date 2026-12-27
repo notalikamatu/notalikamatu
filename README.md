@@ -17,6 +17,21 @@ I'm a software engineer in Accra, Ghana. I work at Virtual Solutions Ghana on [V
 
 **🟢 Open to full-time roles**, remote or in Accra.
 
+## Creator studio
+
+**Create. Learn. Grow.**
+
+I'm also building a creator platform around technology, AI, entrepreneurship, personal growth and everyday life. I share practical experiments, product-building lessons and the stories behind my work.
+
+| Platform | Find me |
+| :-- | :-- |
+| YouTube | [@notalikamatu](https://www.youtube.com/@notalikamatu) |
+| TikTok | @notalikamatu |
+| Instagram | @notalikamatu |
+| X | [@notalikamatu](https://x.com/notalikamatu) |
+
+My visual direction is cinematic and editorial, with deep black, platinum white and restrained teal accents.
+
 ## Selected work
 
 <table>
