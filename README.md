@@ -1,7 +1,7 @@
 <a href="https://alikamatu.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" alt="Hi, I'm Alikamatu Osama. Full-Stack Software Engineer. Backend systems, web and mobile applications, AI integrations." width="100%">
+    <img src="assets/banner-light.png" alt="Hi, I'm Osama Alikamatu. Full-Stack Software Engineer. Backend systems, web and mobile applications, AI integrations." width="100%">
   </picture>
 </a>
 
@@ -26,8 +26,8 @@ I'm also building a creator platform around technology, AI, entrepreneurship, pe
 | Platform | Find me |
 | :-- | :-- |
 | YouTube | [@notalikamatu](https://www.youtube.com/@notalikamatu) |
-| TikTok | @notalikamatu |
-| Instagram | @notalikamatu |
+| TikTok | [@notalikamatu](https://www.tiktok.com/@notalikamatu) |
+| Instagram | [@notalikamatu](https://www.instagram.com/notalikamatu) |
 | X | [@notalikamatu](https://x.com/notalikamatu) |
 
 My visual direction is cinematic and editorial, with deep black, platinum white and restrained teal accents.
@@ -57,9 +57,9 @@ My visual direction is cinematic and editorial, with deep black, platinum white 
     <td width="50%" valign="top">
       <a href="https://alikamatu.com/projects/verndly"><img src="assets/verndly.jpg" alt="Verndly home page" width="100%"></a>
       <h3>Verndly</h3>
-      <p>A marketplace for verified sellers, with a payment ledger and optional buyer escrow. Before launch, 11 stores have listed 360 products.</p>
+      <p>A marketplace for verified sellers, with a payment ledger and optional buyer escrow. By 23 December 2026, 11 stores other than my own had listed 360 products on the live marketplace.</p>
       <p><sub>NestJS · Next.js · PostgreSQL · Redis · Paystack</sub></p>
-      <p><a href="https://alikamatu.com/projects/verndly">Case study</a> · <a href="https://verndly.com">Live site</a> · <a href="https://github.com/alikamatu/vendly">Code</a></p>
+      <p><a href="https://alikamatu.com/projects/verndly">Case study</a> · <a href="https://verndly.com">Live site</a></p>
     </td>
   </tr>
   <tr>
@@ -75,12 +75,12 @@ My visual direction is cinematic and editorial, with deep black, platinum white 
       <h3>Cairn</h3>
       <p>A planner for tasks, habits, and goals, in beta. Changes apply instantly in the browser, and a Gemini assistant answers from your own data.</p>
       <p><sub>Next.js · Zustand · MongoDB · Google Gemini API</sub></p>
-      <p><a href="https://alikamatu.com/projects/cairn-app">Case study</a> · <a href="https://github.com/alikamatu/cairn">Code</a></p>
+      <p><a href="https://alikamatu.com/projects/cairn-app">Case study</a> · <a href="https://github.com/notalikamatu/cairn">Code</a></p>
     </td>
   </tr>
 </table>
 
-Also open source: [PoolTrace](https://github.com/alikamatu/pooltrace), a NestJS and PostgreSQL pipeline that tracks whether Solana liquidity pools stay active as they age.
+Also open source: [PoolTrace](https://github.com/notalikamatu/pooltrace), a NestJS and PostgreSQL pipeline that tracks whether Solana liquidity pools stay active as they age.
 
 ## A bug worth explaining
 
